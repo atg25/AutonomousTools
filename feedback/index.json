@@ -1,0 +1,65 @@
+[
+  {
+    "source_file": "samples/sample_image.png",
+    "media_type": "image",
+    "prompt": "Describe this image in detail, assess the visual quality, and identify any text or objects",
+    "model": "gemini-2.5-flash",
+    "tokens": 2338,
+    "feedback_file": "2026-02-06/images/sample_image_review.md",
+    "saved_utc": "2026-02-06T22:22:58.428746+00:00"
+  },
+  {
+    "source_file": "samples/sample_video.mp4",
+    "media_type": "video",
+    "prompt": "Summarise this video, assess visual and audio quality",
+    "model": "gemini-2.5-flash",
+    "tokens": 4702,
+    "feedback_file": "2026-02-06/video/sample_video_review.md",
+    "saved_utc": "2026-02-06T22:25:36.377290+00:00"
+  },
+  {
+    "source_file": "samples/sample_audio.ogg",
+    "media_type": "audio",
+    "prompt": "Transcribe and assess the audio quality",
+    "model": "gemini-2.5-flash",
+    "tokens": 1688,
+    "feedback_file": "2026-02-06/audio/sample_audio_review.md",
+    "saved_utc": "2026-02-06T22:25:51.040622+00:00"
+  },
+  {
+    "source_file": "<inline-text>",
+    "media_type": "text",
+    "prompt": "Provide a thorough quality review.",
+    "model": "gemini-2.5-flash",
+    "tokens": 2041,
+    "feedback_file": "2026-02-06/text/spelling_check.md",
+    "saved_utc": "2026-02-06T22:26:06.157194+00:00"
+  },
+  {
+    "source_file": "solid_cli/services/review_service.py",
+    "media_type": "text",
+    "prompt": "Code review: assess SOLID adherence, error handling, and suggest improvements",
+    "model": "gemini-2.5-flash",
+    "tokens": 7854,
+    "feedback_file": "2026-02-06/text/review_service_code_review.md",
+    "saved_utc": "2026-02-06T22:26:36.423671+00:00"
+  },
+  {
+    "source_file": "<inline-text>",
+    "media_type": "text",
+    "prompt": "Provide a thorough quality review.",
+    "model": "gemini-2.5-flash",
+    "tokens": 2400,
+    "feedback_file": "2026-02-06/text/post_refactor_smoke.md",
+    "saved_utc": "2026-02-06T22:53:35.626027+00:00"
+  },
+  {
+    "source_file": "knowledge_base/2026-02-07/macos_tahoe_local_llm.md",
+    "media_type": "text",
+    "prompt": "Review this research document for accuracy, completeness, and whether it provides actionable guidance for a developer wanting to use local Apple LLMs on macOS Tahoe",
+    "model": "gemini-2.5-flash",
+    "tokens": 5543,
+    "feedback_file": "2026-02-07/text/macos_tahoe_llm_quality_review.md",
+    "saved_utc": "2026-02-07T00:19:49.713294+00:00"
+  }
+]

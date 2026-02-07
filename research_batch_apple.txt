@@ -1,0 +1,9 @@
+# Apple Intelligence Research - Batch 2
+# Format: tag | query
+
+apple_intelligence_writing_tools | Apple Intelligence writing tools proofread rewrite summarize Smart Reply 2025 how they work
+apple_intelligence_image_generation | Apple Intelligence Image Playground Genmoji image generation on-device diffusion model 2025
+apple_intelligence_siri_2025 | Apple Intelligence Siri personal context understanding on-screen awareness ChatGPT integration 2025 2026
+apple_intelligence_privacy_security | Apple Intelligence privacy security differential privacy on-device processing data protection 2025
+apple_neural_engine | Apple Neural Engine ANE M-series chips A-series performance machine learning inference optimization 2025
+apple_coreml_local_models | Apple Core ML on-device machine learning model deployment conversion optimization performance 2025

@@ -1,0 +1,12 @@
+# Keep source distributions clean (no local secrets or generated artefacts)
+exclude .env
+prune .venv
+prune .vscode
+prune knowledge_base
+prune feedback
+prune samples
+prune solid_cli.egg-info
+
+# Bytecode / caches
+global-exclude __pycache__
+global-exclude *.py[cod]

@@ -1,0 +1,183 @@
+[
+  {
+    "query": "OpenAI Responses API web search tool usage and best practices 2025",
+    "file": "2026-02-06/openai_web_search_api.md",
+    "sources": 8,
+    "saved_utc": "2026-02-06T21:58:17.394198+00:00"
+  },
+  {
+    "query": "Python packaging best practices pyproject.toml setuptools 2025 2026",
+    "file": "2026-02-06/python_packaging_best_practices.md",
+    "sources": 5,
+    "saved_utc": "2026-02-06T21:58:53.114864+00:00"
+  },
+  {
+    "query": "SOLID principles in Python applications Uncle Bob Robert Martin clean architecture",
+    "file": "2026-02-06/solid_principles_python.md",
+    "sources": 1,
+    "saved_utc": "2026-02-06T21:59:31.438472+00:00"
+  },
+  {
+    "query": "CLI tool design patterns Python argparse click rich 2025",
+    "file": "2026-02-06/cli_design_patterns.md",
+    "sources": 5,
+    "saved_utc": "2026-02-06T22:00:01.878128+00:00"
+  },
+  {
+    "query": "AI agents autonomous coding tools 2025 2026 state of the art",
+    "file": "2026-02-06/ai_agents_autonomous_coding.md",
+    "sources": 10,
+    "saved_utc": "2026-02-06T22:01:17.313648+00:00"
+  },
+  {
+    "query": "Python entry_points plugin architecture extensible applications",
+    "file": "2026-02-06/python_plugin_architecture.md",
+    "sources": 2,
+    "saved_utc": "2026-02-06T22:01:55.573483+00:00"
+  },
+  {
+    "query": "Google Gemini API Python SDK multimodal file upload image video audio text analysis 2025 2026 google-genai",
+    "file": "2026-02-06/gemini_multimodal_api.md",
+    "sources": 9,
+    "saved_utc": "2026-02-06T22:18:51.969721+00:00"
+  },
+  {
+    "query": "Apple Intelligence LLM 2025 on-device foundation models overview capabilities features",
+    "file": "2026-02-07/apple_intelligence_overview.md",
+    "sources": 13,
+    "saved_utc": "2026-02-07T00:09:40.354824+00:00"
+  },
+  {
+    "query": "Apple Foundation Models AFM on-device 3B parameter model architecture training data technical details 2024 2025",
+    "file": "2026-02-07/apple_foundation_models_technical.md",
+    "sources": 6,
+    "saved_utc": "2026-02-07T00:10:14.304289+00:00"
+  },
+  {
+    "query": "macOS Tahoe 26 Apple Intelligence local LLM integration developer API private cloud compute 2025 2026",
+    "file": "2026-02-07/macos_tahoe_local_llm.md",
+    "sources": 10,
+    "saved_utc": "2026-02-07T00:10:45.245396+00:00"
+  },
+  {
+    "query": "Apple MLX framework local LLM inference Mac Apple Silicon Python mlx-lm 2025 tutorial getting started",
+    "file": "2026-02-07/apple_mlx_framework.md",
+    "sources": 8,
+    "saved_utc": "2026-02-07T00:11:26.072395+00:00"
+  },
+  {
+    "query": "Apple Intelligence Siri LLM API SiriKit App Intents developer integration Swift Python 2025 2026 how to use programmatically",
+    "file": "2026-02-07/apple_intelligence_developer_api.md",
+    "sources": 11,
+    "saved_utc": "2026-02-07T00:12:11.505644+00:00"
+  },
+  {
+    "query": "Apple Private Cloud Compute PCC architecture security privacy how it works 2024 2025",
+    "file": "2026-02-07/apple_private_cloud_compute.md",
+    "sources": 14,
+    "saved_utc": "2026-02-07T00:13:06.243445+00:00"
+  },
+  {
+    "query": "run local LLM on Mac Apple Silicon llama.cpp MLX Ollama LM Studio comparison performance benchmarks 2025",
+    "file": "2026-02-07/local_llm_mac_tools_comparison.md",
+    "sources": 1,
+    "saved_utc": "2026-02-07T00:14:10.967251+00:00"
+  },
+  {
+    "query": "Apple Foundation Models framework Swift guided generation tool calling WWDC 2025 code examples developer guide",
+    "file": "2026-02-07/apple_foundation_models_framework.md",
+    "sources": 9,
+    "saved_utc": "2026-02-07T00:14:47.015673+00:00"
+  },
+  {
+    "query": "Apple Intelligence writing tools proofread rewrite summarize Smart Reply 2025 how they work",
+    "file": "2026-02-07/apple_intelligence_writing_tools.md",
+    "tag": "apple_intelligence_writing_tools",
+    "sources": 3,
+    "saved_utc": "2026-02-07T00:17:00.655571+00:00"
+  },
+  {
+    "query": "Apple Intelligence Image Playground Genmoji image generation on-device diffusion model 2025",
+    "file": "2026-02-07/apple_intelligence_image_generation.md",
+    "tag": "apple_intelligence_image_generation",
+    "sources": 9,
+    "saved_utc": "2026-02-07T00:17:20.265901+00:00"
+  },
+  {
+    "query": "Apple Intelligence Siri personal context understanding on-screen awareness ChatGPT integration 2025 2026",
+    "file": "2026-02-07/apple_intelligence_siri_2025.md",
+    "tag": "apple_intelligence_siri_2025",
+    "sources": 8,
+    "saved_utc": "2026-02-07T00:17:46.808241+00:00"
+  },
+  {
+    "query": "Apple Intelligence privacy security differential privacy on-device processing data protection 2025",
+    "file": "2026-02-07/apple_intelligence_privacy_security.md",
+    "tag": "apple_intelligence_privacy_security",
+    "sources": 10,
+    "saved_utc": "2026-02-07T00:18:22.033844+00:00"
+  },
+  {
+    "query": "Apple Neural Engine ANE M-series chips A-series performance machine learning inference optimization 2025",
+    "file": "2026-02-07/apple_neural_engine.md",
+    "tag": "apple_neural_engine",
+    "sources": 4,
+    "saved_utc": "2026-02-07T00:18:47.018977+00:00"
+  },
+  {
+    "query": "Apple Core ML on-device machine learning model deployment conversion optimization performance 2025",
+    "file": "2026-02-07/apple_coreml_local_models.md",
+    "tag": "apple_coreml_local_models",
+    "sources": 4,
+    "saved_utc": "2026-02-07T00:19:18.105897+00:00"
+  },
+  {
+    "query": "Apple Foundation Models framework Swift tutorial code example guided generation tool calling step by step developer guide 2025 WWDC",
+    "file": "2026-02-07/apple_foundation_models_swift_tutorial.md",
+    "tag": "apple_foundation_models_swift_tutorial",
+    "sources": 4,
+    "saved_utc": "2026-02-07T00:20:43.881617+00:00"
+  },
+  {
+    "query": "MLX Python tutorial run LLM locally on Mac pip install mlx-lm generate text fine tune quantize model 2025",
+    "file": "2026-02-07/mlx_python_howto.md",
+    "tag": "mlx_python_howto",
+    "sources": 1,
+    "saved_utc": "2026-02-07T00:21:25.400722+00:00"
+  },
+  {
+    "query": "Apple Intelligence on-device model access developer API private cloud compute Foundation Models framework iOS 26 macOS 26 WWDC 2025",
+    "file": "2026-02-07/apple_on_device_developer_api.md",
+    "tag": "apple_on_device_developer_api",
+    "sources": 5,
+    "saved_utc": "2026-02-07T00:24:53.406764+00:00"
+  },
+  {
+    "query": "Apple Foundation Models guided generation tool calling structured output code example Swift developer tutorial WWDC25",
+    "file": "2026-02-07/apple_guided_generation_code.md",
+    "tag": "apple_guided_generation_code",
+    "sources": 4,
+    "saved_utc": "2026-02-07T00:25:30.710370+00:00"
+  },
+  {
+    "query": "run open source LLM on Mac Apple Silicon locally llama.cpp Ollama MLX homebrew step by step 2025",
+    "file": "2026-02-07/local_llm_mac_howto.md",
+    "tag": "local_llm_mac_howto",
+    "sources": 5,
+    "saved_utc": "2026-02-07T00:26:23.043345+00:00"
+  },
+  {
+    "query": "Apple private cloud compute security architecture homomorphic encryption on-device vs server LLM privacy guarantees 2025",
+    "file": "2026-02-07/apple_private_cloud_security.md",
+    "tag": "apple_private_cloud_security",
+    "sources": 2,
+    "saved_utc": "2026-02-07T00:26:55.938217+00:00"
+  },
+  {
+    "query": "Apple Intelligence features macOS Tahoe Siri LLM writing tools image generation summarization mail Smart Reply 2025 2026",
+    "file": "2026-02-07/apple_intelligence_features_tahoe.md",
+    "tag": "apple_intelligence_features_tahoe",
+    "sources": 5,
+    "saved_utc": "2026-02-07T00:27:40.377027+00:00"
+  }
+]

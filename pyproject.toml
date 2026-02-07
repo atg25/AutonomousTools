@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solid-cli"
+version = "1.1.0"
+description = "A small SOLID-inspired CLI framework for easily adding commands."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "openai>=1.14",
+    "google-genai>=1.0",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+solid-cli = "solid_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
